@@ -37,3 +37,7 @@ function frontendHandler() {
     console.log('knop werkt')
     console.log(frontendLink.classList)
 }
+
+frontendLink.addEventListener('animationend', function() {
+    frontendLink.classList.remove('scale')
+})
