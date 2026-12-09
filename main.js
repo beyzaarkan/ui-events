@@ -41,3 +41,18 @@ function frontendHandler() {
 frontendLink.addEventListener('animationend', function() {
     frontendLink.classList.remove('scale')
 })
+
+// & - Translate animatie
+
+let andLink = document.querySelector('a[href="#and"]')
+
+andLink.addEventListener('click', andHandler)
+
+function andHandler() {
+    andLink.classList.toggle('translate')
+    console.log('knop werkt')
+}
+
+andLink.addEventListener('animationend', function() {
+    andLink.classList.remove('translate')
+})
